@@ -1,0 +1,23 @@
+{
+  "name": "unnruthu-crochet",
+  "version": "1.0.0",
+  "description": "Unnruthu - Handmade crochet creations designed just for you",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Prathamesh-Z/UnnruthuCrochet.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Prathamesh-Z/UnnruthuCrochet/issues"
+  },
+  "homepage": "https://github.com/Prathamesh-Z/UnnruthuCrochet#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
